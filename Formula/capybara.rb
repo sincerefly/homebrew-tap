@@ -13,23 +13,23 @@ class Capybara < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.9.1/capybara-darwin-arm64.tar.gz"
-      sha256 "ff13db2d057bcec2cff3f72068f39415a4b325858a7adb494329e395ab84ac20"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-darwin-arm64.tar.gz"
+      sha256 "2395752b4418aea73f235fae5fed6599c39367dda4b9e71da2634894afb6b433"
     end
     on_intel do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.9.1/capybara-darwin-amd64.tar.gz"
-      sha256 "db6274ba068e4fe548d38a94dea96e96d06169fdf20610cfbf6d0fb8c85618ff"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-darwin-amd64.tar.gz"
+      sha256 "bb4c961cad95a5ed630979658b250acce4d58942d5f951ba8798fff21da0d309"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.9.1/capybara-linux-arm64.tar.gz"
-      sha256 "88f61dfd97d715924d40efa89e559648b12b6c9cfe8e94d1a8f54d11a3f1869c"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-linux-arm64.tar.gz"
+      sha256 "11930aee9c46e3295dc9767893f95dbcc78ffdbf0ca92f20c8befcd897f29553"
     end
     on_intel do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.9.1/capybara-linux-amd64.tar.gz"
-      sha256 "e96dbbb1ef26c99a716d44cee1b6b52317ee6b384d544a8821b7c6638716a74f"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-linux-amd64.tar.gz"
+      sha256 "ac8a0ce4202f5a6b86250244f0472c48c863a606eab13d62d061d2a9e2e4898c"
     end
   end
 
