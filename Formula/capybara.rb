@@ -1,5 +1,5 @@
 class Capybara < Formula
-  desc "Add borders to photos, and compress, convert, resize, rotate and flip them"
+  desc "Add borders to photos, and compress, convert, stitch, resize and turn them"
   homepage "https://github.com/sincerefly/capybara"
   license "MIT"
 
@@ -9,27 +9,28 @@ class Capybara < Formula
   depends_on "libheif"
   depends_on "librsvg"
   depends_on "oxipng"
+  depends_on "uv"
   depends_on "webp"
 
   on_macos do
     on_arm do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-darwin-arm64.tar.gz"
-      sha256 "2395752b4418aea73f235fae5fed6599c39367dda4b9e71da2634894afb6b433"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.11.0/capybara-darwin-arm64.tar.gz"
+      sha256 "deaffbb3016699007ef0f9ebd8ea48a8f533f0438b682e4ca4187a87f13d6f94"
     end
     on_intel do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-darwin-amd64.tar.gz"
-      sha256 "bb4c961cad95a5ed630979658b250acce4d58942d5f951ba8798fff21da0d309"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.11.0/capybara-darwin-amd64.tar.gz"
+      sha256 "f468442af23fd5a14f6cbd36f24ba139a6d86cc9439353c703387168668cd638"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-linux-arm64.tar.gz"
-      sha256 "11930aee9c46e3295dc9767893f95dbcc78ffdbf0ca92f20c8befcd897f29553"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.11.0/capybara-linux-arm64.tar.gz"
+      sha256 "105033b75d41869d9d68afe3f585561df17c630ef05f1d933459a3295cd4a3b5"
     end
     on_intel do
-      url "https://github.com/sincerefly/capybara/releases/download/v0.10.0/capybara-linux-amd64.tar.gz"
-      sha256 "ac8a0ce4202f5a6b86250244f0472c48c863a606eab13d62d061d2a9e2e4898c"
+      url "https://github.com/sincerefly/capybara/releases/download/v0.11.0/capybara-linux-amd64.tar.gz"
+      sha256 "305c11bcc603c99d001b8a2c89c6d0e8cd33b14cbe6dd22af2961ccde24b0453"
     end
   end
 
